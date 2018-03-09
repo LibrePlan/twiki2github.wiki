@@ -1,0 +1,66 @@
+<span id="PageTop"></span> [TWiki](/twiki/bin/view/Main/WebHome)&gt;![](/twiki/pub/TWiki/TWikiDocGraphics/web-bg-small.gif) [LibrePlan Web](WebHome)&gt;[ItEr68S04BugFixing](ItEr68S04BugFixing "Topic revision: 10 (24 Jan 2011 - 12:00:15)") (24 Jan 2011, [OscarGonzalez](/twiki/bin/view/Main/OscarGonzalez))[Edit](ItEr68S04BugFixing?t=1520599835 "Edit this topic text")[Attach](/twiki/bin/attach/LibrePlan/ItEr68S04BugFixing "Attach an image or document to this topic")  
+
+<span id="ItEr68S04BugFixing"></span> [ItEr68S04BugFixing](ItEr68S04BugFixing)
+==============================================================================
+
+<span id="edittable1"></span>
+
+|                        |                                          |
+|------------------------|------------------------------------------|
+| Story summary          | Bug fixing                               |
+| Iteration              | [ItEr68week02To03](ItEr68week02To03)     |
+| FEA                    | [ItEr68S04BugFixing](ItEr68S04BugFixing) |
+| Story Lead             |                                          |
+| Next Story             |                                          |
+| Passed acceptance test | No                                       |
+
+**Acceptance Criteria**
+
+**Additional Specification Comments**
+
+**Implementation Notes**
+
+|     |     |
+|-----|-----|
+|     |     |
+
+**Delay Causes**
+
+**Final or Pending Considerations**
+
+|     |     |
+|-----|-----|
+|     |     |
+
+### <span id="Commits"></span> Commits
+
+%RPSHOWGITCOMMITS%
+
+### <span id="Tasks_in_this_story"></span> Tasks in this story
+
+<span id="edittable2"></span>
+
+| [Tasks](ItEr68S04BugFixing?sortcol=0;table=2;up=0#sorted_table "Sort by this column") | [Est](ItEr68S04BugFixing?sortcol=1;table=2;up=0#sorted_table "Sort by this column") | [Spent](ItEr68S04BugFixing?sortcol=2;table=2;up=0#sorted_table "Sort by this column") | [To do](ItEr68S04BugFixing?sortcol=3;table=2;up=0#sorted_table "Sort by this column") | [Risk](ItEr68S04BugFixing?sortcol=4;table=2;up=0#sorted_table "Sort by this column") | [Reviewer](ItEr68S04BugFixing?sortcol=5;table=2;up=0#sorted_table "Sort by this column") | [Developer](ItEr68S04BugFixing?sortcol=6;table=2;up=0#sorted_table "Sort by this column") | [Task Name](ItEr68S04BugFixing?sortcol=7;table=2;up=0#sorted_table "Sort by this column") | [Start Date](ItEr68S04BugFixing?sortcol=8;table=2;up=0#sorted_table "Sort by this column") | [Est End Date](ItEr68S04BugFixing?sortcol=9;table=2;up=0#sorted_table "Sort by this column") | [End Date](ItEr68S04BugFixing?sortcol=10;table=2;up=0#sorted_table "Sort by this column") |
+|---------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Task                                                                                  | 10                                                                                  | 11.75                                                                                 | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [ManuelRego](/twiki/bin/view/Main/ManuelRego)                                             | Bug fixing.                                                                               |                                                                                            |                                                                                              |                                                                                           |
+| Task                                                                                  | 10                                                                                  | 10.75                                                                                 | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [OscarGonzalez](/twiki/bin/view/Main/OscarGonzalez)                                       | Bug fixing.                                                                               |                                                                                            |                                                                                              |                                                                                           |
+| Task                                                                                  | 20                                                                                  | 20                                                                                    | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [SusanaMontes](/twiki/bin/view/Main/SusanaMontes)                                         | Bug fixing                                                                                |                                                                                            |                                                                                              |                                                                                           |
+| Task                                                                                  | 10                                                                                  | 15.25                                                                                 | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                           | Application testing                                                                       |                                                                                            |                                                                                              |                                                                                           |
+| Task                                                                                  | 10                                                                                  | 35.5                                                                                  | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [LorenzoTilve](/twiki/bin/view/Main/LorenzoTilve)                                         | Bug fixing                                                                                |                                                                                            |                                                                                              |                                                                                           |
+| Task                                                                                  | 20                                                                                  | 29                                                                                    | 0                                                                                     | Low                                                                                  | [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                          | [DiegoPino](/twiki/bin/view/Main/DiegoPino)                                               | Bug fixing                                                                                |                                                                                            |                                                                                              |                                                                                           |
+
+### <span id="Total_Hours_in_this_Story"></span> Total Hours in this Story
+
+| [User](ItEr68S04BugFixing?sortcol=0;table=3;up=0#sorted_table "Sort by this column") | [Spent in XpTracker](ItEr68S04BugFixing?sortcol=1;table=3;up=0#sorted_table "Sort by this column") | [Spent in phpReport](ItEr68S04BugFixing?sortcol=2;table=3;up=0#sorted_table "Sort by this column") | [Ok?](ItEr68S04BugFixing?sortcol=3;table=3;up=0#sorted_table "Sort by this column") |
+|--------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| [ManuelRego](/twiki/bin/view/Main/ManuelRego)                                        | 11.75                                                                                              | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| [LorenzoTilve](/twiki/bin/view/Main/LorenzoTilve)                                    | 35.5                                                                                               | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| [OscarGonzalez](/twiki/bin/view/Main/OscarGonzalez)                                  | 10.75                                                                                              | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| [SusanaMontes](/twiki/bin/view/Main/SusanaMontes)                                    | 20                                                                                                 | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| [DiegoPino](/twiki/bin/view/Main/DiegoPino)                                          | 29                                                                                                 | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| [JavierMoran](/twiki/bin/view/Main/JavierMoran)                                      | 15.25                                                                                              | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+| Total                                                                                | 122.25                                                                                             | 0                                                                                                  | ![ALERT!](/twiki/pub/TWiki/TWikiDocGraphics/warning.gif "ALERT!")                   |
+
+------------------------------------------------------------------------
+
+Copyright (c) by the contributing authors. All material on this collaboration platform is the property of the contributing authors.

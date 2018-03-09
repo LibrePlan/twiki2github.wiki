@@ -1,0 +1,3 @@
+<span id="PageTop"></span> [TWiki](/twiki/bin/view/Main/WebHome)&gt;![](/twiki/pub/TWiki/TWikiDocGraphics/web-bg-small.gif) [LibrePlan Web](WebHome)&gt;[XpShowWindowScript](XpShowWindowScript "Topic revision: 1 (13 Jul 2004 - 02:09:45)") (13 Jul 2004, RafaelAlvarez[?](/twiki/bin/view/Main/RafaelAlvarez?topicparent=LibrePlan.XpShowWindowScript "Create this topic") )[Edit](XpShowWindowScript?t=1520599910 "Edit this topic text")[Attach](/twiki/bin/attach/LibrePlan/XpShowWindowScript "Attach an image or document to this topic")  
+
+Copyright (c) by the contributing authors. All material on this collaboration platform is the property of the contributing authors.

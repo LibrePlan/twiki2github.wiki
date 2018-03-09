@@ -1,0 +1,13 @@
+<span id="PageTop"></span> [TWiki](/twiki/bin/view/Main/WebHome)&gt;![](/twiki/pub/TWiki/TWikiDocGraphics/web-bg-small.gif) [LibrePlan Web](WebHome)&gt;[XpProjectStories](XpProjectStories "Topic revision: 2 (11 Jul 2004 - 03:50:46)") (11 Jul 2004, RafaelAlvarez[?](/twiki/bin/view/Main/RafaelAlvarez?topicparent=LibrePlan.XpProjectStories "Create this topic") )[Edit](XpProjectStories?t=1520599909 "Edit this topic text")[Attach](/twiki/bin/attach/LibrePlan/XpProjectStories "Attach an image or document to this topic")  
+
+### <span id="Completed_stories_for_project"></span> Completed stories for project
+
+| [Team](XpProjectStories?sortcol=0;table=1;up=0#sorted_table "Sort by this column") | [Iteration](XpProjectStories?sortcol=1;table=1;up=0#sorted_table "Sort by this column") | [Story](XpProjectStories?sortcol=2;table=1;up=0#sorted_table "Sort by this column") | [Summary](XpProjectStories?sortcol=3;table=1;up=0#sorted_table "Sort by this column") | [FEA](XpProjectStories?sortcol=4;table=1;up=0#sorted_table "Sort by this column") | [Completion Date](XpProjectStories?sortcol=5;table=1;up=0#sorted_table "Sort by this column") |
+|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
+
+### <span id="Uncompleted_stories_for_project"></span> Uncompleted stories for project
+
+| [Team](XpProjectStories?sortcol=0;table=2;up=0#sorted_table "Sort by this column") | [Iteration](XpProjectStories?sortcol=1;table=2;up=0#sorted_table "Sort by this column") | [Story](XpProjectStories?sortcol=2;table=2;up=0#sorted_table "Sort by this column") | [Summary](XpProjectStories?sortcol=3;table=2;up=0#sorted_table "Sort by this column") | [FEA](XpProjectStories?sortcol=4;table=2;up=0#sorted_table "Sort by this column") |
+|------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
+
+Copyright (c) by the contributing authors. All material on this collaboration platform is the property of the contributing authors.
